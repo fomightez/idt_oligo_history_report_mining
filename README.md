@@ -26,7 +26,7 @@ The scripts:
 - `mine_idt_primer_download_simply.py` - a related utility script that is a simple miner of the downloaded IDT Oligo History Reports that just gets sequence and name and length and Tm and makes a TSV for each oligo. This is only a utility for me to collect information into a primer list/spreadsheet quickly, as what is produced is not directly easily intergrated with established primers lists. For integration, you want  `idt_primer_download_miner.py.
 - `compare4ordered_spec_sheet-derivedVSdownloadedDataSheet.py` - is a related utility script I used to compare the results I got from scanned spec sheets vs. what was mined using `mine_idt_primer_download_simply.py` from the downloaeed IDT OLigo History reports. It was for checking results to make sure I was aware where OCR failed and could fix the established primer list I had earlier made with only OCR.
 
-**The main script `idt_primer_download_miner.py` handles duplexes and modified oligos, like TaqMan probes.** And they way it handles these plays nicely with the combining script that gets run as part of the process in `Updating_primer_list_with_data_from_IDT_Oligo_History_reports_and_scanned_IDT_Spec_Sheets.ipynb`.
+**The main script `idt_primer_download_miner.py` handles duplexes and modified oligos, like TaqMan probes.** And they way it handles these plays nicely with the combining script that gets run as part of the process in `Updating_primer_list_with_data_from_IDT_Oligo_History_reports_and_scanned_IDT_Spec_Sheets.ipynb`. (Or with `Updating_primer_list_with_data_from_IDT_Oligo_History_reportsFOR_JUPYTERLITE.ipynb` if you are just adding data from downloaded Oligo History Reports and so can use JupyterLite to do the updating to the established primer list.)
 
 
 ## Related
